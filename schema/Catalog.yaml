@@ -23,10 +23,10 @@ properties:
     items:
       $ref: "./Provider.yaml"
   exp:
-    description: Timestamp after which catalog will expire
+    description: Absolute expiry of this catalog, as an RFC 3339 date-time (for example, 2027-01-01T00:00:00Z). The catalog is not valid after this instant. Use `exp` for a fixed point in time; use `ttl` for a validity period relative to when the catalog is sent.
     type: string
     format: date-time
   ttl:
-    description: Duration in seconds after which this catalog will expire
+    description: Relative validity of this catalog, as a duration in seconds (for example, 3600). Use `ttl` for a validity period counted from when the catalog is sent; use `exp` for a fixed point in time.
     type: string
 
