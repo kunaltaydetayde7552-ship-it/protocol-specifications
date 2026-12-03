@@ -878,11 +878,11 @@ components:
           items:
             $ref: '#/components/schemas/Provider'
         exp:
-          description: 'Absolute expiry of this catalog, as an RFC 3339 date-time (for example, 2027-01-01T00:00:00Z). The catalog is not valid after this instant. Use `exp` for a fixed point in time; use `ttl` for a validity period relative to when the catalog is sent.'
+          description: 'Absolute expiry of this catalog, as an RFC 3339 date-time (for example, 2027-01-01T00:00:00Z). The catalog is not valid after this instant. Use `exp` for a fixed point in time; use `ttl` for a duration.'
           type: string
           format: date-time
         ttl:
-          description: 'Relative validity of this catalog, as a duration in seconds (for example, 3600). Use `ttl` for a validity period counted from when the catalog is sent; use `exp` for a fixed point in time.'
+          description: 'Validity of this catalog, as a duration in seconds (for example, 3600). Use `ttl` for a duration; use `exp` for a fixed point in time.'
           type: string
     Category:
       description: A label under which a collection of items can be grouped.
